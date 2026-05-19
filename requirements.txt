@@ -1,0 +1,6 @@
+streamlit
+langchain-openai
+langchain-ollama
+langchain-chroma
+sentence-transformers
+langchain-huggingface
